@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- css links -->
+		<link rel="stylesheet" href="css_files/all.min.css" />
+		<link rel="stylesheet" href="css_files/normalize.css" />
+		<link rel="stylesheet" href="css_files/main.css" />
+		<!-- google fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap"
+			rel="stylesheet"
+		/>
+
+		<title>Sadat Academy</title>
+		<style>
+			form input {
+				display: block;
+				width: 150%;
+				margin-bottom: 25px;
+				padding: 15px;
+				border: none;
+				border-bottom: 1px solid #ccc;
+				background-color: #f9f9f9;
+				caret-color: var(--main-color);
+				border-radius: 15px;
+			}
+			form input:focus {
+				outline: none;
+				outline: 3px solid #eee;
+			}
+			.parentf {
+				display: flex;
+				justify-content: space-around;
+				margin-top: 70px;
+				margin-right: 200px;
+			}
+			.parentf .childf:nth-child(2) {
+				width: 200px;
+			}
+			.parentf .childf:nth-child(2) div {
+				display: flex;
+			}
+			input[type="radio"] {
+				width: 15px;
+				height: 15px;
+				margin-left: auto;
+			}
+			input[type="checkbox"] {
+				width: 16px;
+				height: 16px;
+				margin-left: auto;
+			}
+			.a {
+				padding: 10px 20px;
+				margin-left: 467px;
+				font-size: 25px;
+				color: white;
+				margin-top: 0px;
+				background-color: #2196f3;
+				border-radius: 10px;
+				border: none;
+				transition: 0.3s;
+				cursor: pointer;
+				margin-bottom: 30px;
+				margin-right: 100px;
+			}
+			.a:hover {
+				background-color: #2195f393;
+			}
+		</style>
+		<link rel="stylesheet" href="css_files/all.min.css" />
+		<link rel="stylesheet" href="css_files/normalize.css" />
+		<link rel="stylesheet" href="css_files/main.css" />
+		<title>Log In</title>
+	</head>
+	<body>
+		<div class="container">
+			<div class="header">
+				<div class="logo">
+					<img src="imgs/sams_logo (2).png" alt="" />
+				</div>
+				<div class="links" dir="rtl">
+					<div class="link"><a href="index.html">الصفحة الرئيسية</a></div>
+					<div class="link active"><a href="login.html">تسجيل الدخول</a></div>
+					<div class="link"><a href="../academy.php">الارشاد الاكاديمي</a></div>
+					<div class="link"><a href="contact.html">اتصل بنا</a></div>
+				</div>
+			</div>
+		</div>
+		<div class="container">
+			<form action="login.html" method="post">
+				<div class="parentf">
+					<div class="childf">
+						 First name
+						<input
+							type="text"
+							id="Fn"
+							name="firstname"
+							class="Name"
+							placeholder="first Name"
+							required
+						/>
+						<br />
+						last name
+						<input
+							type="text"
+							id="Fn"
+							name="last name"
+							class="name"
+							placeholder="last name"
+							required
+						/>
+						<br />
+						E-mail
+						<input
+							type="text"
+							id="Fn"
+							name="e-mail"
+							class="e-mail"
+							placeholder="e-mail"
+							required
+							/>
+							<br/>
+						Password
+						<input
+							type="text"
+							class="number"
+							id="num"
+							placeholder="Password"
+							name="Pnumber"
+							required
+						/><br />
+						 Repeat Password
+						<input
+							type="text"
+							class="number"
+							id="num"
+							placeholder="Password"
+							name="Pnumber"
+							required
+						/><br />
+					</div>
+				</div>
+				<a class="a" href="index.html">Sign in! </a>
+			</form>
+		</div>
+		<script>
+			let btn = document.querySelector("a");
+			let in1 = document.getElementById("Fn");
+			let in2 = document.getElementById("num");
+
+			console.log(btn);
+			btn.onclick = function (e) {
+				if (in1.value == "" || in2.value == "") {
+					window.alert("Please Enter The Full Info");
+				}
+			};
+		</script>
+	</body>
+</html>
